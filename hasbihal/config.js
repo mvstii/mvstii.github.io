@@ -12,7 +12,7 @@
 const ANKET = {
   // Apps Script web uygulamasının adresi (…/exec ile biter).
   // Boş kalırsa site demo modunda çalışır: yanıtlar kaydedilmez.
-  apiUrl: "",
+  apiUrl: "https://script.google.com/macros/s/AKfycbyjQh3NQvukzvR8T1uMrQZz38oIE8aIatmWjPQm5zOsC2wYm8y5-guK1GAy-tky8cbT/exec",
 
   // Buluşma turu. Yeni bir hasbihal için değiştir (ör. "hasbihal-2"):
   // tablodaki "Tur" sütunu buluşmaları ayırır, aynı cihazdan yeniden yanıt verilebilir.
