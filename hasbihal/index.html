@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hasbihal anketi</title>
+  <meta name="description" content="Hasbihal buluşması için dört kısa soru ve bir öneri kutusu.">
+  <meta name="theme-color" content="#EEF2F3">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hasbihal nasıldı?">
+  <meta property="og:description" content="Dört kısa soru, bir de öneri kutusu. Yarım dakika sürer.">
+  <link rel="icon" href="assets/cay.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bitter.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="progress" id="progress" role="progressbar" aria-label="İlerleme" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"></div>
+
+    <header class="masthead">
+      <svg class="glass" viewBox="0 0 48 64" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="bardak-kesit">
+            <path d="M9 6C9 18 17 24 17 34C17 39 13 42 13 47C13 53 17 56 24 56C31 56 35 53 35 47C35 42 31 39 31 34C31 24 39 18 39 6Z"/>
+          </clipPath>
+        </defs>
+        <ellipse cx="24" cy="58.6" rx="19" ry="4.2" fill="#FFFFFF" stroke="#2B1D19" stroke-width="1.6"/>
+        <g clip-path="url(#bardak-kesit)">
+          <rect x="0" y="13" width="48" height="50" fill="#8E2A1E"/>
+          <ellipse cx="24" cy="13" rx="15" ry="1.7" fill="#D9962E"/>
+          <path d="M12.5 9C13 17 19 23 19.5 32" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+        <path d="M9 6C9 18 17 24 17 34C17 39 13 42 13 47C13 53 17 56 24 56C31 56 35 53 35 47C35 42 31 39 31 34C31 24 39 18 39 6Z" fill="none" stroke="#2B1D19" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>
+      <h1 class="wordmark" id="baslik">hasbihal</h1>
+    </header>
+
+    <p class="notice" id="demo-notice" hidden>
+      Demo modu: yanıtlar kaydedilmiyor. <code>config.js</code> dosyasındaki <code>apiUrl</code> doldurulunca gerçek kayıt başlar.
+    </p>
+
+    <noscript>
+      <p class="notice">Anketi doldurmak için tarayıcında JavaScript açık olmalı.</p>
+    </noscript>
+
+    <form class="thread" id="anket" novalidate aria-labelledby="baslik">
+      <div class="vh" aria-hidden="true">
+        <label>Bu alanı boş bırak <input type="text" name="website" id="hp" tabindex="-1" autocomplete="off"></label>
+      </div>
+    </form>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="assets/api.js"></script>
+  <script src="assets/anket.js"></script>
+</body>
+</html>
