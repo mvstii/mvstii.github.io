@@ -22,8 +22,7 @@ const ANKET = {
 
   // Sohbetin açılış mesajları (her satır ayrı bir balon).
   greeting: [
-    "Selam! Buluşma nasıldı, merak ediyoruz.",
-    "Dört kısa soru var, sonunda da önerilerini yazabilirsin. İsim sormuyoruz, yanıtlar anonim.",
+    "Sana dört sorum var.",
   ],
 
   // type "choice": tek seçim. type "text": yazılı yanıt.
